@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* 
+header{
+    border-bottom: 1px solid red;
+    padding-block: 16px;
+} */
+
+/* 
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1280px;
+    margin: 0 auto;
+} */
+
+/* h1{
+    font-size: 24px;
+    font-weight: 600px;
+} */
+
+/* div{
+    display: flex;
+    gap: 24px;
+} */
+
+.image{
+    width: 250px;
+}
